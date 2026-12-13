@@ -1,7 +1,7 @@
 {
-  "v": 8,
+  "v": 9,
   "minNative": 1,
-  "file": "bundle-v8.zip",
-  "sha256": "4aa4281d638979e3792a43eb2e9406d73844c5338893e55341f14a3db0a600b5",
-  "notes": "Best graphics quality + one-tap online rooms"
+  "file": "bundle-v9.zip",
+  "sha256": "34a49ad7fe99b20d0c489fd1d3abf3461de2fd37156107b00ec8f15ba2ec3040",
+  "notes": "Realistic volumetric clouds in the sky"
 }
