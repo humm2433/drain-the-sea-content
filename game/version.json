@@ -1,7 +1,7 @@
 {
-  "v": 9,
+  "v": 10,
   "minNative": 1,
-  "file": "bundle-v9.zip",
-  "sha256": "34a49ad7fe99b20d0c489fd1d3abf3461de2fd37156107b00ec8f15ba2ec3040",
-  "notes": "Realistic volumetric clouds in the sky"
+  "file": "bundle-v10.zip",
+  "sha256": "97e4eef6fdfa6d095ab21aad79a985622a2abe8c785812baf5c04032b5597b32",
+  "notes": "New online rooms: 3D lobby, ready/start, kick, ping, reconnect + menu redesign"
 }
